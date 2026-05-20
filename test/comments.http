@@ -1,0 +1,8 @@
+POST http://localhost:3000/comments
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiZW1haWwiOiJ0ZXN0MUBnbWFpbC5jb20iLCJpYXQiOjE3NzkyOTEyNzIsImV4cCI6MTc3OTg5NjA3Mn0.0PpdSTf34uSS7l7cPEKi1sTaDfeNAsh_UMZaDxzAxwc
+
+{
+  "content": "Nice Blog!",
+  "postId": 1
+}
